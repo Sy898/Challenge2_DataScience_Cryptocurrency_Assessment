@@ -1,0 +1,10 @@
+Clone repository from GitHub. Pull the latest code.
+
+Installation Steps:
+pip install requests pandas matplotlib networkx
+
+1. Click on main.py and run
+
+OR
+
+2. run py .\main.py on terminal
