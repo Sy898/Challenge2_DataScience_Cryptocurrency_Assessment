@@ -18,6 +18,10 @@ Volume spikes detected: 0
 Price spikes detected: 1
 Price spike on 2025-08-22 15:02
 
+[2 different plot graphs will appear after running the script as shown in README.md]
+    1. A Bitcoin transaction network graph, showing wallet addresses as nodes and transactions as directed edges.
+    2. A cryptocurrency price time-series chart, displaying price movements with highlighted volume and price anomalies.
+
 WALLET_ADDRESS = "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"
 
 Results 2(without potential suspicious activity):
@@ -30,3 +34,7 @@ Transactions over 10 BTC: 0
 Volume spikes detected: 0
 Price spikes detected: 1
 Price spike on 2025-08-22 15:02
+
+[2 different plot graphs will appear after running the script as shown in README.md]
+    1. A Bitcoin transaction network graph, showing wallet addresses as nodes and transactions as directed edges.
+    2. A cryptocurrency price time-series chart, displaying price movements with highlighted volume and price anomalies.
